@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cement 3DP Mix Predictor"
+  short_description: "Generic 3DCP literature-to-model workflow"
+  default_prompt: "Use $cement-3dp-mix-predictor to build a task-specific water-cement 3D printing mix prediction workflow."
+
+policy:
+  allow_implicit_invocation: true

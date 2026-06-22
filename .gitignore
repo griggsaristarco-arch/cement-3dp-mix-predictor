@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+env/
+processed/
+corpus/
+txt/
+*.joblib
+*.npz
+nonOA.csv
+index_raw.csv
+index_clean.csv
+index_screened.csv
+clean_log.csv
+candidates.jsonl
